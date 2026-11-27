@@ -64,7 +64,7 @@
       };
       "com.bambulab.BambuStudio".Context = {
         sockets = ["x11"];
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
       };
       "com.bitwarden.desktop".Context = {
         sockets = ["x11"];
@@ -81,12 +81,11 @@
         };
       };
       "com.orcaslicer.OrcaSlicer".Context = {
-        sockets = ["x11"];
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
       };
       "com.prusa3d.PrusaSlicer".Context = {
         sockets = ["x11"];
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
       };
       "com.usebottles.bottles".Context = {
         features = ["multiarch"];
@@ -120,11 +119,11 @@
         sockets = ["pulseaudio"];
       };
       "org.blender.Blender".Context = {
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
         sockets = ["pulseaudio"];
       };
       "org.freecad.FreeCAD".Context = {
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
       };
       "org.getmonero.Monero".Context = {
         filesystems = ["~/Monero:create"];
@@ -147,7 +146,7 @@
         shared = ["!network"];
       };
       "org.kicad.KiCad".Context = {
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
       };
       "org.localsend.localsend_app".Context = {
         filesystems = ["xdg-download/localsend:create"];
@@ -160,7 +159,7 @@
         sockets = ["pulseaudio"];
       };
       "org.openscad.OpenSCAD".Context = {
-        filesystems = ["xdg-documents/3d"];
+        filesystems = ["xdg-documents/projects/3d"];
       };
       "org.signal.Signal".Context = {
         filesystems = ["xdg-download/signal:create"];
