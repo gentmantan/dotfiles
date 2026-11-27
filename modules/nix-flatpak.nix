@@ -13,6 +13,7 @@
       "com.valvesoftware.Steam"
       "dev.vencord.Vesktop"
       "io.freetubeapp.FreeTube"
+      "io.github.IshuSinghSE.aurynk"
       "io.github.ungoogled_software.ungoogled_chromium"
       "io.gitlab.librewolf-community"
       "jp.nonbili.noutube"
