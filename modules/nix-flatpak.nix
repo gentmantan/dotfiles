@@ -5,7 +5,6 @@
     # Note that the first installation may take long with too many apps
     packages = [
       "com.bambulab.BambuStudio"
-      "com.bitwarden.desktop"
       "com.google.AndroidStudio"
       "com.orcaslicer.OrcaSlicer"
       "com.prusa3d.PrusaSlicer"
@@ -24,7 +23,6 @@
       "org.getmonero.Monero"
       "org.gimp.GIMP"
       "org.inkscape.Inkscape"
-      "org.kde.kdenlive"
       "org.keepassxc.KeePassXC"
       "org.kicad.KiCad"
       "org.libreoffice.LibreOffice"
@@ -66,9 +64,6 @@
         sockets = ["x11"];
         filesystems = ["xdg-documents/projects/3d"];
       };
-      "com.bitwarden.desktop".Context = {
-        sockets = ["x11"];
-      };
       "com.google.AndroidStudio" = {
         Context = {
           devices = ["kvm"];
@@ -90,7 +85,7 @@
       "com.usebottles.bottles".Context = {
         features = ["multiarch"];
         filesystems = ["~/games"];
-        sockets = ["x11" "pulseaudio"];
+        sockets = ["pulseaudio"];
       };
       "com.valvesoftware.Steam".Context = {
         features = ["multiarch" "per-app-dev-shm"];
@@ -119,26 +114,19 @@
         sockets = ["pulseaudio"];
       };
       "org.blender.Blender".Context = {
-        filesystems = ["xdg-documents/projects/3d"];
+        filesystems = ["xdg-documents/projects/3d" "xdg-videos"];
         sockets = ["pulseaudio"];
       };
       "org.freecad.FreeCAD".Context = {
         filesystems = ["xdg-documents/projects/3d"];
       };
       "org.getmonero.Monero".Context = {
-        filesystems = ["~/Monero:create"];
+        persistent = ["Monero"];
       };
       "org.gimp.GIMP".Context = {
         filesystems = ["xdg-pictures"];
       };
       "org.inkscape.Inkscape".Context = {
-        filesystems = ["xdg-pictures"];
-      };
-      "org.kde.kdenlive".Context = {
-        filesystems = ["xdg-videos"];
-        sockets = ["pulseaudio"];
-      };
-      "org.kde.krita".Context = {
         filesystems = ["xdg-pictures"];
       };
       "org.keepassxc.KeePassXC".Context = {
