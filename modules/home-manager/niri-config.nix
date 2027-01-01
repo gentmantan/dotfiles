@@ -322,9 +322,11 @@
     checkConfig = false;
     extraConfig = lib.mkBefore ''
       include "dms/alttab.kdl"
+      include "dms/animations.kdl"
       include "dms/binds.kdl"
       include "dms/colors.kdl"
       include "dms/cursor.kdl"
+      include "dms/input.kdl"
       include "dms/layout.kdl"
       include "dms/outputs.kdl"
       include "dms/windowrules.kdl"
